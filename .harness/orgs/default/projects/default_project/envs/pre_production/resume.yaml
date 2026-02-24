@@ -1,0 +1,8 @@
+environment:
+  name: resume
+  identifier: resume
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: default
+  projectIdentifier: default_project
